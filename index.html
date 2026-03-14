@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>NOCTRA</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="bg-black text-white">
+
+<header class="border-b border-gray-800">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center p-6">
+
+<h1 class="text-xl tracking-widest">NOCTRA</h1>
+
+<nav class="space-x-6 text-sm">
+
+<a href="#">Home</a>
+<a href="#">Coleção</a>
+<a href="#">Shop</a>
+<a href="#">Contato</a>
+
+</nav>
+
+<div>
+
+<input placeholder="Buscar"
+class="bg-black border border-gray-700 px-3 py-1 text-sm">
+
+</div>
+
+</div>
+
+</header>
+
+
+<section class="h-[80vh] flex items-center justify-center text-center">
+
+<div>
+
+<h2 class="text-5xl md:text-7xl tracking-widest mb-6">
+COLEÇÃO 2026
+</h2>
+
+<p class="text-gray-400 mb-6">
+Streetwear de luxo
+</p>
+
+<a href="#produtos"
+class="border px-8 py-3 hover:bg-white hover:text-black transition">
+EXPLORAR
+</a>
+
+</div>
+
+</section>
+
+
+<section id="produtos" class="max-w-7xl mx-auto py-20 px-6">
+
+<h2 class="text-3xl text-center mb-12 tracking-widest">
+PRODUTOS
+</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+<div class="produto">
+
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+
+<h3>Camiseta Cross</h3>
+
+<p>R$280</p>
+
+<button onclick="addCarrinho('Camiseta Cross',280)">
+Adicionar
+</button>
+
+</div>
+
+
+<div class="produto">
+
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+
+<h3>Calça Black Denim</h3>
+
+<p>R$690</p>
+
+<button onclick="addCarrinho('Calça Black Denim',690)">
+Adicionar
+</button>
+
+</div>
+
+
+<div class="produto">
+
+<img src="https://images.unsplash.com/photo-1520975928316-56d11c0e3b7b">
+
+<h3>Jaqueta Leather</h3>
+
+<p>R$1200</p>
+
+<button onclick="addCarrinho('Jaqueta Leather',1200)">
+Adicionar
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer class="border-t border-gray-800 text-center py-10 text-gray-400">
+
+<p>© 2026 by thzzzwh</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
